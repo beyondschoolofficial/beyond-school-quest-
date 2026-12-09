@@ -1,0 +1,185 @@
+import type { BadgeDef, LeaderboardEntry, WorldInfo } from '../types';
+
+export const WORLDS: WorldInfo[] = [
+  {
+    id: 'maths',
+    name: 'Maths Kingdom',
+    subtitle: 'Floating puzzles, glowing geometry & number magic',
+    topics: ['Mental Maths', 'Fractions & %', 'Geometry', 'Logic & Teasers'],
+    accentHex: '#f59e0b',
+    cardImage: 'assets/images/card_maths.jpg',
+    icon: '📐',
+  },
+  {
+    id: 'science',
+    name: 'Science Explorer',
+    subtitle: 'Futuristic lab, orbiting atoms & cosmic wonders',
+    topics: ['Physics', 'Chemistry', 'Biology & Body', 'Space'],
+    accentHex: '#06b6d4',
+    cardImage: 'assets/images/card_science.jpg',
+    icon: '🔬',
+  },
+  {
+    id: 'geography',
+    name: 'Geography Explorer',
+    subtitle: 'Spinning 3D globe, peaks, oceans & monuments',
+    topics: ['Capitals', 'Oceans & Maps', 'Landforms', 'Climate'],
+    accentHex: '#10b981',
+    cardImage: 'assets/images/card_geography.jpg',
+    icon: '🌍',
+  },
+];
+
+export const DIFFICULTY_CONFIG = {
+  easy: {
+    label: 'Easy',
+    tagline: '25s timer • Warm-up explorer',
+    timePerQuestion: 25,
+    basePoints: 100,
+    color: '#22c55e',
+    stars: '★☆☆',
+  },
+  medium: {
+    label: 'Medium',
+    tagline: '20s timer • Rising scholar',
+    timePerQuestion: 20,
+    basePoints: 150,
+    color: '#f59e0b',
+    stars: '★★☆',
+  },
+  hard: {
+    label: 'Hard',
+    tagline: '15s timer • Master genius',
+    timePerQuestion: 15,
+    basePoints: 200,
+    color: '#ef4444',
+    stars: '★★★',
+  },
+} as const;
+
+export const BADGES: BadgeDef[] = [
+  {
+    id: 'first_quest',
+    name: 'First Discovery',
+    description: 'Complete your very first Beyond School Quest.',
+    icon: '🌟',
+    color: '#fbbf24',
+  },
+  {
+    id: 'maths_monarch',
+    name: 'Maths Monarch',
+    description: 'Score 75%+ accuracy in Maths Kingdom.',
+    icon: '👑',
+    color: '#f59e0b',
+  },
+  {
+    id: 'lab_genius',
+    name: 'Lab Genius',
+    description: 'Score 75%+ accuracy in Science Explorer.',
+    icon: '⚛️',
+    color: '#06b6d4',
+  },
+  {
+    id: 'globe_trotter',
+    name: 'Globe Trotter',
+    description: 'Score 75%+ accuracy in Geography Explorer.',
+    icon: '🧭',
+    color: '#10b981',
+  },
+  {
+    id: 'combo_spark',
+    name: 'Unstoppable Streak',
+    description: 'Reach a 5x consecutive correct answer streak.',
+    icon: '🔥',
+    color: '#f97316',
+  },
+  {
+    id: 'speed_scholar',
+    name: 'Lightning Mind',
+    description: 'Answer a question correctly with 75%+ time left.',
+    icon: '⚡',
+    color: '#eab308',
+  },
+  {
+    id: 'flawless',
+    name: 'Flawless Victory',
+    description: 'Achieve 100% accuracy in any quiz quest.',
+    icon: '🏆',
+    color: '#ec4899',
+  },
+  {
+    id: 'beyond_scholar',
+    name: 'Beyond Scholar',
+    description: 'Complete quests in all three subject worlds.',
+    icon: '🎓',
+    color: '#8b5cf6',
+  },
+];
+
+export const PRESET_NICKNAMES = [
+  'StarExplorer',
+  'PiWizard',
+  'AstroKid',
+  'TerraScout',
+  'QuantumAce',
+  'CosmoSpark',
+  'ApexMind',
+  'OrbitHero',
+];
+
+export const SEEDED_LEADERBOARD: LeaderboardEntry[] = [
+  {
+    id: 'seed_1',
+    nickname: 'PiWizard',
+    world: 'maths',
+    difficulty: 'hard',
+    score: 2680,
+    accuracy: 100,
+    timestamp: 1700000001,
+  },
+  {
+    id: 'seed_2',
+    nickname: 'AstroKid',
+    world: 'science',
+    difficulty: 'hard',
+    score: 2450,
+    accuracy: 88,
+    timestamp: 1700000002,
+  },
+  {
+    id: 'seed_3',
+    nickname: 'TerraScout',
+    world: 'geography',
+    difficulty: 'medium',
+    score: 2120,
+    accuracy: 100,
+    timestamp: 1700000003,
+  },
+  {
+    id: 'seed_4',
+    nickname: 'NovaSpark',
+    world: 'science',
+    difficulty: 'medium',
+    score: 1890,
+    accuracy: 88,
+    timestamp: 1700000004,
+  },
+  {
+    id: 'seed_5',
+    nickname: 'EulerFox',
+    world: 'maths',
+    difficulty: 'medium',
+    score: 1740,
+    accuracy: 88,
+    timestamp: 1700000005,
+  },
+  {
+    id: 'seed_6',
+    nickname: 'AtlasDrift',
+    world: 'geography',
+    difficulty: 'easy',
+    score: 1460,
+    accuracy: 100,
+    timestamp: 1700000006,
+  },
+];
